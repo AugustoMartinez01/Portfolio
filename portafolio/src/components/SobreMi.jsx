@@ -18,6 +18,20 @@ export default function SobreMi() {
             titulo={t.sobreMi.titulo}
             marcado={t.sobreMi.tituloMarcado}
           />
+          <div className="sobre__perfil">
+            <img
+              className="sobre__foto"
+              src="/foto-augusto.jpg"
+              alt={perfil.nombre}
+              width="160"
+              height="160"
+              loading="lazy"
+            />
+            <div className="sobre__nombre">
+              <strong>{perfil.nombre}</strong>
+              <span>{perfil.apodo} · San Miguel de Tucumán</span>
+            </div>
+          </div>
           <p>{t.sobreMi.parrafo1(perfil.apodo)}</p>
           <p>{t.sobreMi.parrafo2}</p>
         </div>

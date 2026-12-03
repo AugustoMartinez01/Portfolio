@@ -1242,6 +1242,44 @@ img {
   margin-bottom: 28px;
 }
 
+.sobre__perfil {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-bottom: 26px;
+}
+
+.sobre__foto {
+  flex: none;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--marino-950);
+  box-shadow: 0 0 0 3px #2e7bd6, 0 18px 40px rgba(0, 0, 0, 0.45);
+}
+
+.sobre__nombre strong {
+  display: block;
+  font-size: 1.25rem;
+  color: #fff;
+}
+
+.sobre__nombre span {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  color: var(--c-sobre);
+}
+
+@media (max-width: 520px) {
+  .sobre__foto {
+    width: 104px;
+    height: 104px;
+  }
+}
+
 .sobre__texto p {
   font-size: 1.1rem;
   line-height: 1.7;
