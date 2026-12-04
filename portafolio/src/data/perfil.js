@@ -10,6 +10,8 @@ export const perfil = {
   github: 'https://github.com/AugustoMartinez01',
   linkedin: 'https://www.linkedin.com/in/tukodes', // dejalo vacío si no tenés LinkedIn y no se muestra
   instagram: 'https://www.instagram.com/tukodesdev/',
+  // Cuando Facebook deje elegir nombre de usuario, cambialo por 'https://www.facebook.com/tukodes'
+  facebook: 'https://www.facebook.com/profile.php?id=61597332505644',
 }
 
 // Herramientas y tecnologías con las que trabajás (se muestran en "Sobre mí", agrupadas).

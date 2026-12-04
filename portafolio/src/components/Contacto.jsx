@@ -30,6 +30,14 @@ function IconoInstagram() {
   )
 }
 
+function IconoFacebook() {
+  return (
+    <svg className="red__icono" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.87.25-1.46 1.5-1.46H16.6V4.46A21 21 0 0 0 14.3 4.3c-2.28 0-3.84 1.4-3.84 3.95v2.25H7.9v3h2.56V21z" />
+    </svg>
+  )
+}
+
 // Abre Gmail en una pestaña nueva con un mail nuevo dirigido a vos
 // y el asunto ya escrito.
 function linkGmail(email, textoAsunto) {
@@ -89,6 +97,12 @@ export default function Contacto() {
               <a href={perfil.instagram} target="_blank" rel="noreferrer" className="boton boton--contorno">
                 <IconoInstagram />
                 Instagram
+              </a>
+            )}
+            {perfil.facebook && (
+              <a href={perfil.facebook} target="_blank" rel="noreferrer" className="boton boton--contorno">
+                <IconoFacebook />
+                Facebook
               </a>
             )}
           </div>
